@@ -88,4 +88,5 @@ git push -u origin main
 
 - This project folder is located at `blog-system/blog-system` within the workspace.
 - Update `.env` database values before running migrations.
+- Add Category and Tags first, then proceed with adding Blogs
 
